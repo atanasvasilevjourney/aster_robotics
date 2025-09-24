@@ -1,0 +1,6 @@
+# Aster Exchange API Configuration
+ASTER_API_KEY=your_aster_api_key_here
+ASTER_API_SECRET=your_aster_api_secret_here
+
+# Moon Dev API Configuration
+MOONDEV_API_KEY=your_moondev_api_key_here
